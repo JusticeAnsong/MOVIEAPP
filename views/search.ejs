@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Movie Search</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="/search.css">
+</head>
+
+<body>
+
+  <div class="search-container">
+
+    <form action="/movies" method="GET">
+
+      <h1>🎬 Movie Finder</h1>
+
+      <p class="subtitle">Search for your favorite movies</p>
+
+      <input 
+        type="search" 
+        name="search"
+        id="search"
+        placeholder="e.g. Batman, Avengers..."
+        required
+      >
+
+      <div class="btn-group">
+        <button type="submit">Search</button>
+        <button type="reset">Reset</button>
+      </div>
+
+    </form>
+
+  </div>
+
+</body>
+</html>

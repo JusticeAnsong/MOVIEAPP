@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Movies</title>
+
+  <link rel="stylesheet" href="/stylesheets/design.css">
+</head>
+
+<body>
+
+  <h2 class="heading">
+    🎬 Results for "<%= searchQuery %>"
+  </h2>
+
+  <% if (data && data.length > 0) { %>
+
+    <div class="movie-container">
+
+      <% data.forEach(movie => { %>
+
+        <div class="movie-card">
+
+          <!-- POSTER (with fallback) -->
+          <img 
+            src="<%= movie.poster_path 
+              ? 'https://image.tmdb.org/t/p/w500' + movie.poster_path 
+              : 'https://via.placeholder.com/300x450?text=No+Image' %>" 
+            alt="<%= movie.title %>"
+          >
+
+          <!-- HOVER OVERLAY -->
+          <div class="overlay">
+
+            <h3><%= movie.title %></h3>
+
+            <p><strong>⭐</strong> <%= movie.vote_average %></p>
+
+            <p><strong>📅</strong> <%= movie.release_date %></p>
+
+            <p class="overview">
+              <%= movie.overview 
+                ? movie.overview.substring(0, 100) + "..." 
+                : "No description available" %>
+            </p>
+
+          </div>
+
+        </div>
+
+      <% }) %>
+
+    </div>
+
+  <% } else { %>
+
+    <div class="no-results">
+      <p>😢 No movies found</p>
+    </div>
+
+  <% } %>
+
+</body>
+</html>

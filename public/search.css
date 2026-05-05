@@ -1,0 +1,108 @@
+/* FULL PAGE CENTER */
+body {
+  margin: 0;
+  height: 100vh;
+  font-family: Arial, sans-serif;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background: linear-gradient(135deg, #0f0f1a, #1a1a2e);
+  color: white;
+}
+
+/* CONTAINER */
+.search-container {
+  text-align: center;
+}
+
+/* FORM CARD */
+form {
+  background: #1c1c2b;
+  padding: 40px;
+  border-radius: 15px;
+  width: 340px;
+
+  box-shadow: 0 15px 40px rgba(0,0,0,0.5);
+
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+
+  animation: fadeIn 0.5s ease;
+}
+
+/* TITLE */
+h1 {
+  margin: 0;
+  color: #ff3d3d;
+}
+
+/* SUBTITLE */
+.subtitle {
+  color: #aaa;
+  font-size: 14px;
+  margin-top: -5px;
+}
+
+/* INPUT */
+input {
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  font-size: 16px;
+
+  background: #0f0f1a;
+  color: white;
+}
+
+input:focus {
+  box-shadow: 0 0 10px #ff3d3d;
+}
+
+/* BUTTON GROUP */
+.btn-group {
+  display: flex;
+  gap: 10px;
+}
+
+/* BUTTONS */
+button {
+  flex: 1;
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+
+  background: linear-gradient(45deg, #ff3d3d, #ff1a75);
+  color: white;
+
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.05);
+}
+
+/* RESET BUTTON */
+button[type="reset"] {
+  background: #444;
+}
+
+button[type="reset"]:hover {
+  background: #666;
+}
+
+/* ANIMATION */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

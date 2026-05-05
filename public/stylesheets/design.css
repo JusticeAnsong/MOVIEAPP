@@ -1,0 +1,203 @@
+/* =========================
+   GLOBAL STYLES
+========================= */
+body {
+  margin: 0;
+  font-family: 'Arial', sans-serif;
+  background: linear-gradient(135deg, #0f0f1a, #1a1a2e);
+  color: white;
+}
+
+/* =========================
+   HEADINGS
+========================= */
+h1, h2 {
+  text-align: center;
+  color: #ff3d3d;
+  margin-top: 20px;
+  letter-spacing: 1px;
+}
+
+/* =========================
+   HOME PAGE
+========================= */
+.home-container {
+  text-align: center;
+  margin-top: 120px;
+}
+
+.home-container p {
+  color: #aaa;
+}
+
+/* HOME LINK BUTTON */
+a {
+  display: inline-block;
+  margin: 20px auto;
+  padding: 12px 22px;
+  background: linear-gradient(45deg, #ff3d3d, #ff1a75);
+  color: white;
+  text-decoration: none;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+a:hover {
+  transform: scale(1.05);
+}
+
+/* =========================
+   SEARCH PAGE
+========================= */
+.search-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* SEARCH CARD */
+.search-container form {
+  background: #1c1c2b;
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  width: 350px;
+}
+
+/* SEARCH LABEL */
+.search-container label {
+  font-size: 20px;
+  color: #ff3d3d;
+  font-weight: bold;
+}
+
+/* SEARCH INPUT */
+.search-container input[type="search"] {
+  width: 100%;
+  padding: 14px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  font-size: 16px;
+  background: #0f0f1a;
+  color: white;
+}
+
+.search-container input[type="search"]:focus {
+  box-shadow: 0 0 12px #ff3d3d;
+}
+
+/* SEARCH BUTTONS */
+.search-container button {
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  background: #ff3d3d;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.search-container button:hover {
+  background: #e60000;
+  transform: scale(1.05);
+}
+
+.search-container button[type="reset"] {
+  background: #444;
+}
+
+.search-container button[type="reset"]:hover {
+  background: #666;
+}
+
+/* =========================
+   MOVIE GRID
+========================= */
+.movie-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 25px;
+  padding: 20px;
+}
+
+/* =========================
+   MOVIE CARD (UPGRADED)
+========================= */
+.movie-card {
+  position: relative;
+  border-radius: 15px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.movie-card:hover {
+  transform: scale(1.07);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.6);
+}
+
+/* MOVIE IMAGE */
+.movie-card img {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+}
+
+/* =========================
+   OVERLAY (NEW LOGIC)
+========================= */
+.overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+
+  background: linear-gradient(to top, rgba(0,0,0,0.9), transparent);
+
+  padding: 15px;
+  color: white;
+
+  transform: translateY(100%);
+  transition: transform 0.3s ease;
+}
+
+/* SHOW OVERLAY ON HOVER */
+.movie-card:hover .overlay {
+  transform: translateY(0);
+}
+
+/* TEXT INSIDE OVERLAY */
+.overlay h3 {
+  margin: 5px 0;
+  font-size: 16px;
+}
+
+.overlay p {
+  font-size: 13px;
+  margin: 4px 0;
+  color: #ccc;
+}
+
+/* OVERVIEW */
+.overview {
+  font-size: 12px;
+  color: #aaa;
+}
+
+/* =========================
+   NO RESULTS
+========================= */
+.no-results {
+  text-align: center;
+  margin-top: 50px;
+  font-size: 20px;
+  color: #ccc;
+}
